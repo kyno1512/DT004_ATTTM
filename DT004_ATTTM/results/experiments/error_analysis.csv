@@ -1,0 +1,46 @@
+﻿dataset,seed,detector_id,detector_name,fn_case_variant,fn_exact_reuse,fp_hard_negative,fp_normal
+nist_acvp,7,linear_raw,1. Baseline (Linear List O(N)),143,0,0,0
+nist_acvp,7,raw_hash_set,2. Raw Hash Set (Không chuẩn hóa),143,0,0,0
+nist_acvp,7,nonce_only_set,3. Nonce-Only Set (Bỏ ghép khóa),0,0,190,0
+nist_acvp,7,sqlite_index,4. SQLite Indexed Query (CSDL),0,0,0,0
+nist_acvp,7,proposed,5. Proposed (Hash Set O(1) + Chuẩn hóa),0,0,0,0
+nist_acvp,123,linear_raw,1. Baseline (Linear List O(N)),149,0,0,0
+nist_acvp,123,raw_hash_set,2. Raw Hash Set (Không chuẩn hóa),149,0,0,0
+nist_acvp,123,nonce_only_set,3. Nonce-Only Set (Bỏ ghép khóa),0,0,204,0
+nist_acvp,123,sqlite_index,4. SQLite Indexed Query (CSDL),0,0,0,0
+nist_acvp,123,proposed,5. Proposed (Hash Set O(1) + Chuẩn hóa),0,0,0,0
+nist_acvp,2024,linear_raw,1. Baseline (Linear List O(N)),162,0,0,0
+nist_acvp,2024,raw_hash_set,2. Raw Hash Set (Không chuẩn hóa),162,0,0,0
+nist_acvp,2024,nonce_only_set,3. Nonce-Only Set (Bỏ ghép khóa),0,0,198,0
+nist_acvp,2024,sqlite_index,4. SQLite Indexed Query (CSDL),0,0,0,0
+nist_acvp,2024,proposed,5. Proposed (Hash Set O(1) + Chuẩn hóa),0,0,0,0
+wycheproof,7,linear_raw,1. Baseline (Linear List O(N)),21,0,0,0
+wycheproof,7,raw_hash_set,2. Raw Hash Set (Không chuẩn hóa),21,0,0,0
+wycheproof,7,nonce_only_set,3. Nonce-Only Set (Bỏ ghép khóa),0,0,464,246
+wycheproof,7,sqlite_index,4. SQLite Indexed Query (CSDL),0,0,0,0
+wycheproof,7,proposed,5. Proposed (Hash Set O(1) + Chuẩn hóa),0,0,0,0
+wycheproof,123,linear_raw,1. Baseline (Linear List O(N)),25,0,0,0
+wycheproof,123,raw_hash_set,2. Raw Hash Set (Không chuẩn hóa),25,0,0,0
+wycheproof,123,nonce_only_set,3. Nonce-Only Set (Bỏ ghép khóa),0,0,498,269
+wycheproof,123,sqlite_index,4. SQLite Indexed Query (CSDL),0,0,0,0
+wycheproof,123,proposed,5. Proposed (Hash Set O(1) + Chuẩn hóa),0,0,0,0
+wycheproof,2024,linear_raw,1. Baseline (Linear List O(N)),26,0,0,0
+wycheproof,2024,raw_hash_set,2. Raw Hash Set (Không chuẩn hóa),26,0,0,0
+wycheproof,2024,nonce_only_set,3. Nonce-Only Set (Bỏ ghép khóa),0,0,521,268
+wycheproof,2024,sqlite_index,4. SQLite Indexed Query (CSDL),0,0,0,0
+wycheproof,2024,proposed,5. Proposed (Hash Set O(1) + Chuẩn hóa),0,0,0,0
+cavs_pyca,7,linear_raw,1. Baseline (Linear List O(N)),275,0,0,0
+cavs_pyca,7,raw_hash_set,2. Raw Hash Set (Không chuẩn hóa),275,0,0,0
+cavs_pyca,7,nonce_only_set,3. Nonce-Only Set (Bỏ ghép khóa),0,0,867,8966
+cavs_pyca,7,sqlite_index,4. SQLite Indexed Query (CSDL),0,0,0,0
+cavs_pyca,7,proposed,5. Proposed (Hash Set O(1) + Chuẩn hóa),0,0,0,0
+cavs_pyca,123,linear_raw,1. Baseline (Linear List O(N)),285,0,0,0
+cavs_pyca,123,raw_hash_set,2. Raw Hash Set (Không chuẩn hóa),285,0,0,0
+cavs_pyca,123,nonce_only_set,3. Nonce-Only Set (Bỏ ghép khóa),0,0,882,8858
+cavs_pyca,123,sqlite_index,4. SQLite Indexed Query (CSDL),0,0,0,0
+cavs_pyca,123,proposed,5. Proposed (Hash Set O(1) + Chuẩn hóa),0,0,0,0
+cavs_pyca,2024,linear_raw,1. Baseline (Linear List O(N)),284,0,0,0
+cavs_pyca,2024,raw_hash_set,2. Raw Hash Set (Không chuẩn hóa),284,0,0,0
+cavs_pyca,2024,nonce_only_set,3. Nonce-Only Set (Bỏ ghép khóa),0,0,890,8971
+cavs_pyca,2024,sqlite_index,4. SQLite Indexed Query (CSDL),0,0,0,0
+cavs_pyca,2024,proposed,5. Proposed (Hash Set O(1) + Chuẩn hóa),0,0,0,0

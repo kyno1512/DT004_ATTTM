@@ -1,0 +1,59 @@
+<mxfile host="app.diagrams.net" agent="Draw.io">
+  <diagram id="arch-vertical-bw" name="Kiến trúc hệ thống (Dọc - Trắng đen)">
+    <mxGraphModel dx="1635" dy="867" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="660" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12.5;" value="&lt;b&gt;1. Nhật ký đầu vào&lt;/b&gt;&lt;br&gt;(key_id đã băm, nonce,&lt;br&gt;timestamp, service)" vertex="1">
+          <mxGeometry height="80" width="360" x="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12.5;" value="&lt;b&gt;2. Chuẩn hóa Hex&lt;/b&gt;&lt;br&gt;Bỏ &#39;0x&#39;, chữ thường, bỏ &#39;:&#39;, &#39;-&#39;, khoảng trắng&lt;br&gt;(vd: 0xA1:B2 → a1b2)" vertex="1">
+          <mxGeometry height="85" width="360" x="220" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;fontSize=12;" value="&lt;b&gt;3. Tra cứu Bảng băm&lt;br&gt;(Hash Table - set O(1))&lt;br&gt;Kiểm tra cặp (key_id, nonce)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="150" width="290" x="255" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12.5;" value="&lt;b&gt;Lưu cặp (key_id, nonce)&lt;/b&gt;&lt;br&gt;vào Hash Table &amp; SQLite&lt;br&gt;(Bình thường)" vertex="1">
+          <mxGeometry height="90" width="250" x="60" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=12.5;" value="&lt;b&gt;PHÁT HIỆN VI PHẠM!&lt;/b&gt;&lt;br&gt;Xuất cảnh báo SIEM (JSON)&lt;br&gt;&amp; truy vết log gốc (SQLite)" vertex="1">
+          <mxGeometry height="90" width="250" x="490" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="2" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=1.5;strokeColor=#000000;" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=1.5;strokeColor=#000000;" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CJ0wtbwfCZj7f_7H0gTe-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="615" y="370" />
+            </Array>
+            <mxPoint x="550" y="370" as="sourcePoint" />
+            <mxPoint x="640" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CJ0wtbwfCZj7f_7H0gTe-7" connectable="0" parent="CJ0wtbwfCZj7f_7H0gTe-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;font-size: 12px; font-weight: 700; background-color: rgb(255, 255, 255);&quot;&gt;Đã tồn tại&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1188" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CJ0wtbwfCZj7f_7H0gTe-9" edge="1" parent="1" source="4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="185" y="370" />
+            </Array>
+            <mxPoint x="130" y="320" as="sourcePoint" />
+            <mxPoint x="180" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CJ0wtbwfCZj7f_7H0gTe-10" connectable="0" parent="CJ0wtbwfCZj7f_7H0gTe-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;br&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 12px; font-weight: 700; background-color: rgb(255, 255, 255); float: none; display: inline !important;&quot;&gt;Chưa gặp&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.002" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

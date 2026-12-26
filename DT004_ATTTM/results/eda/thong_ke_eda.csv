@@ -1,0 +1,23 @@
+﻿Tham_So,Gia_Tri
+tong_so_vector_acvp,60
+phan_bo_iv_bits,"{'96': 30, '120': 30}"
+phan_bo_key_bits,{'128': 60}
+tong_so_log_thuc_nghiem,10000
+co_cau_log,"{'normal': 9488, 'case_variant': 162, 'hard_negative': 198, 'exact_reuse': 152}"
+so_luong_vi_pham_dung_lai_nonce,314
+ty_le_vi_pham_phan_tram,3.14
+nist_acvp__vector_goc,60
+nist_acvp__vector_hop_le,60
+nist_acvp__tong_log_moi_seed,10000
+nist_acvp__ty_le_vi_pham_pct,3.14
+nist_acvp__co_cau_log,"{'normal': 9488, 'case_variant': 162, 'hard_negative': 198, 'exact_reuse': 152}"
+wycheproof__vector_goc,316
+wycheproof__vector_hop_le,232
+wycheproof__tong_log_moi_seed,10000
+wycheproof__ty_le_vi_pham_pct,0.48
+wycheproof__co_cau_log,"{'normal': 9431, 'hard_negative': 521, 'exact_reuse': 22, 'case_variant': 26}"
+cavs_pyca__vector_goc,7875
+cavs_pyca__vector_hop_le,7875
+cavs_pyca__tong_log_moi_seed,30000
+cavs_pyca__ty_le_vi_pham_pct,1.94
+cavs_pyca__co_cau_log,"{'normal': 28529, 'hard_negative': 890, 'case_variant': 284, 'exact_reuse': 297}"

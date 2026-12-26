@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-12-26T15:48:20.557688",
+  "os": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26300"
+  },
+  "cpu": {
+    "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+    "architecture": "AMD64",
+    "cores_logical": 16
+  },
+  "python": {
+    "version": "3.14.7",
+    "compiler": "MSC v.1944 64 bit (AMD64)",
+    "executable": "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "sqlite_version": "3.50.4"
+  },
+  "packages": {
+    "cryptography": "50.0.2",
+    "pyyaml": "6.0.3",
+    "tabulate": "0.10.0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pytest": "9.1.1"
+  }
+}

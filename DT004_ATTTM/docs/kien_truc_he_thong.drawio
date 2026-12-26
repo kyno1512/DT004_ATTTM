@@ -1,0 +1,29 @@
+<mxfile host="app.diagrams.net" modified="2026-12-07T06:12:00.000Z" agent="Draw.io" version="24.7.17">
+  <diagram id="arch-vertical-bw" name="Kiến trúc hệ thống (Dọc - Trắng đen)">
+    <mxGraphModel dx="800" dy="680" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="660" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;1. Nhật ký đầu vào&lt;/b&gt;&lt;br&gt;(key_id đã băm, nonce,&lt;br&gt;timestamp, service)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12.5;" vertex="1" parent="1">
+          <mxGeometry x="220" y="30" width="360" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b&gt;2. Chuẩn hóa Hex&lt;/b&gt;&lt;br&gt;Bỏ '0x', chữ thường, bỏ ':', '-', khoảng trắng&lt;br&gt;(vd: 0xA1:B2 → a1b2)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12.5;" vertex="1" parent="1">
+          <mxGeometry x="220" y="160" width="360" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;3. Tra cứu Bảng băm&lt;br&gt;(Hash Table - set O(1))&lt;br&gt;Kiểm tra cặp (key_id, nonce)&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="255" y="295" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;Lưu cặp (key_id, nonce)&lt;/b&gt;&lt;br&gt;vào Hash Table &amp; SQLite&lt;br&gt;(Bình thường)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12.5;" vertex="1" parent="1">
+          <mxGeometry x="60" y="490" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;PHÁT HIỆN VI PHẠM!&lt;/b&gt;&lt;br&gt;Xuất cảnh báo SIEM (JSON)&lt;br&gt;&amp; truy vết log gốc (SQLite)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=12.5;" vertex="1" parent="1">
+          <mxGeometry x="490" y="490" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" value="Chưa gặp" style="edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=0.5;entryY=0;strokeWidth=1.5;strokeColor=#000000;fontSize=12;fontStyle=1;" edge="1" parent="1" source="4" target="5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" value="Đã tồn tại" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0.5;entryY=0;strokeWidth=1.5;strokeColor=#000000;fontSize=12;fontStyle=1;" edge="1" parent="1" source="4" target="6"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

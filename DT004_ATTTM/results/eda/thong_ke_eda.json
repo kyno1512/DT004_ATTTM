@@ -1,0 +1,121 @@
+{
+  "tong_so_vector_acvp": 60,
+  "phan_bo_iv_bits": {
+    "96": 30,
+    "120": 30
+  },
+  "phan_bo_key_bits": {
+    "128": 60
+  },
+  "tong_so_log_thuc_nghiem": 10000,
+  "co_cau_log": {
+    "normal": 9488,
+    "case_variant": 162,
+    "hard_negative": 198,
+    "exact_reuse": 152
+  },
+  "so_luong_vi_pham_dung_lai_nonce": 314,
+  "ty_le_vi_pham_phan_tram": 3.14,
+  "da_tap_du_lieu": {
+    "nist_acvp": {
+      "display_name": "NIST ACVP-AES-GCM-1.0",
+      "raw_stats": {
+        "algorithm": "ACVP-AES-GCM",
+        "revision": "1.0",
+        "tong_so_vector_goc": 60,
+        "so_vector_loai_bo_loi": 0,
+        "so_vector_trung": 0,
+        "so_vector_hop_le": 60
+      },
+      "phan_bo_iv_bits": {
+        "96": 30,
+        "120": 30
+      },
+      "phan_bo_key_bits": {
+        "128": 60
+      },
+      "tong_log_moi_seed": 10000,
+      "co_cau_log": {
+        "normal": 9488,
+        "case_variant": 162,
+        "hard_negative": 198,
+        "exact_reuse": 152
+      },
+      "so_vi_pham": 314,
+      "ty_le_vi_pham_pct": 3.14
+    },
+    "wycheproof": {
+      "display_name": "Google Project Wycheproof (AES-GCM)",
+      "raw_stats": {
+        "algorithm": "AES-GCM",
+        "revision": "aead_test_schema_v1.json",
+        "tong_so_vector_goc": 316,
+        "so_vector_loai_bo_loi": 6,
+        "so_vector_trung": 78,
+        "so_vector_hop_le": 232,
+        "phan_bo_result": {
+          "valid": 229,
+          "invalid": 87
+        }
+      },
+      "phan_bo_iv_bits": {
+        "96": 119,
+        "64": 7,
+        "128": 58,
+        "120": 3,
+        "160": 3,
+        "256": 3,
+        "512": 3,
+        "1024": 3,
+        "2056": 3,
+        "8": 6,
+        "16": 6,
+        "32": 6,
+        "48": 6,
+        "80": 6
+      },
+      "phan_bo_key_bits": {
+        "128": 80,
+        "256": 77,
+        "192": 75
+      },
+      "tong_log_moi_seed": 10000,
+      "co_cau_log": {
+        "normal": 9431,
+        "hard_negative": 521,
+        "exact_reuse": 22,
+        "case_variant": 26
+      },
+      "so_vi_pham": 48,
+      "ty_le_vi_pham_pct": 0.48
+    },
+    "cavs_pyca": {
+      "display_name": "PyCA cryptography / NIST CAVS 14.0 (AES-256-GCM)",
+      "raw_stats": {
+        "algorithm": "AES-256-GCM (NIST CAVS 14.0 / PyCA)",
+        "revision": "CAVS 14.0",
+        "tong_so_vector_goc": 7875,
+        "so_vector_loai_bo_loi": 0,
+        "so_vector_trung": 0,
+        "so_vector_hop_le": 7875
+      },
+      "phan_bo_iv_bits": {
+        "96": 2625,
+        "8": 2625,
+        "1024": 2625
+      },
+      "phan_bo_key_bits": {
+        "256": 7875
+      },
+      "tong_log_moi_seed": 30000,
+      "co_cau_log": {
+        "normal": 28529,
+        "hard_negative": 890,
+        "case_variant": 284,
+        "exact_reuse": 297
+      },
+      "so_vi_pham": 581,
+      "ty_le_vi_pham_pct": 1.94
+    }
+  }
+}

@@ -1,0 +1,118 @@
+<mxfile host="app.diagrams.net" agent="Draw.io">
+  <diagram id="tree-5-readable" name="Sơ đồ phân rã 5 phương pháp">
+    <mxGraphModel dx="1208" dy="640" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1220" pageHeight="440" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="root" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=13;" value="&lt;b&gt;Các phương pháp phát hiện tái sử dụng Nonce (5 bộ)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="430" x="395" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="t0" edge="1" parent="1" style="edgeStyle=none;endArrow=none;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="75" as="sourcePoint" />
+            <mxPoint x="610" y="102" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bus1" edge="1" parent="1" style="edgeStyle=none;endArrow=none;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="102" as="sourcePoint" />
+            <mxPoint x="1085" y="102" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.3;fontSize=12;" value="&lt;b&gt;Baseline gốc&lt;/b&gt;" vertex="1">
+          <mxGeometry height="42" width="210" x="30" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.3;fontSize=12;" value="&lt;b&gt;Thử nghiệm cắt bỏ (Ablation)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="42" width="290" x="345" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="g3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.3;fontSize=12;" value="&lt;b&gt;Đối chứng CSDL&lt;/b&gt;" vertex="1">
+          <mxGeometry height="42" width="210" x="745" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="g4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.6;fontSize=12;" value="&lt;b&gt;Giải pháp đề xuất&lt;/b&gt;" vertex="1">
+          <mxGeometry height="42" width="210" x="980" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="eg1" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=5;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="102" as="sourcePoint" />
+            <mxPoint x="135" y="128" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eg2" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=5;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="490" y="102" as="sourcePoint" />
+            <mxPoint x="490" y="128" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eg3" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=5;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="850" y="102" as="sourcePoint" />
+            <mxPoint x="850" y="128" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eg4" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=5;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1085" y="102" as="sourcePoint" />
+            <mxPoint x="1085" y="128" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontSize=11.5;" value="&lt;b&gt;1. Baseline (List)&lt;/b&gt;&lt;br&gt;&lt;br&gt;Duyệt từng dòng trong list O(N).&lt;br&gt;So khớp chuỗi thô (key_id, nonce),&lt;br&gt;không chuẩn hóa hex.&lt;br&gt;&lt;i&gt;→ Chậm, sót lỗi đổi định dạng&lt;/i&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="30" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontSize=11.5;" value="&lt;b&gt;2. Raw Hash (Set)&lt;/b&gt;&lt;br&gt;&lt;br&gt;Tra nhanh bằng set O(1).&lt;br&gt;Giữ ghép key_id nhưng cố tình&lt;br&gt;bỏ bước chuẩn hóa hex.&lt;br&gt;&lt;i&gt;→ Đo lỗi sót khi thiếu chuẩn hóa&lt;/i&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="268" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontSize=11.5;" value="&lt;b&gt;3. Nonce-Only (Set)&lt;/b&gt;&lt;br&gt;&lt;br&gt;Tra nhanh bằng set O(1)&lt;br&gt;và có chuẩn hóa hex, nhưng&lt;br&gt;chỉ xét nonce (bỏ key_id).&lt;br&gt;&lt;i&gt;→ Đo báo giả khi khác khóa&lt;/i&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="506" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.2;fontSize=11.5;" value="&lt;b&gt;4. SQLite Index (CSDL)&lt;/b&gt;&lt;br&gt;&lt;br&gt;Lưu &amp; tra (key_id, nonce)&lt;br&gt;bằng chỉ mục B-Tree trên đĩa,&lt;br&gt;có đủ chuẩn hóa hex.&lt;br&gt;&lt;i&gt;→ So tốc độ ổ đĩa với RAM&lt;/i&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="745" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="m5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.8;fontSize=11.5;" value="&lt;b&gt;5. Proposed (Đề xuất)&lt;/b&gt;&lt;br&gt;&lt;br&gt;Tra bảng băm set O(1) trên RAM.&lt;br&gt;Kết hợp đủ cả chuẩn hóa hex&lt;br&gt;và ghép cặp (key_id, nonce).&lt;br&gt;&lt;i&gt;→ Chính xác &amp; tốc độ cao&lt;/i&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="980" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="em1" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=5;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="170" as="sourcePoint" />
+            <mxPoint x="135" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ab_t" edge="1" parent="1" style="edgeStyle=none;endArrow=none;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="490" y="170" as="sourcePoint" />
+            <mxPoint x="490" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ab_bus" edge="1" parent="1" style="edgeStyle=none;endArrow=none;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="373" y="200" as="sourcePoint" />
+            <mxPoint x="611" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="em2" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=5;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="373" y="200" as="sourcePoint" />
+            <mxPoint x="373" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="em3" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=5;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="611" y="200" as="sourcePoint" />
+            <mxPoint x="611" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="em4" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=5;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="850" y="170" as="sourcePoint" />
+            <mxPoint x="850" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="em5" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=5;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1085" y="170" as="sourcePoint" />
+            <mxPoint x="1085" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

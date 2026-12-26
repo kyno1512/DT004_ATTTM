@@ -1,0 +1,599 @@
+{
+  "nist_acvp": {
+    "seed": 2024,
+    "n_bootstrap": 2000,
+    "proposed_ci": {
+      "recall": {
+        "mean": 100.0,
+        "ci_low": 100.0,
+        "ci_high": 100.0
+      },
+      "f1": {
+        "mean": 100.0,
+        "ci_low": 100.0,
+        "ci_high": 100.0
+      },
+      "false_alarm": {
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    },
+    "comparisons": {
+      "linear_raw": {
+        "mcnemar": {
+          "b_proposed_wins": 162,
+          "c_other_wins": 0,
+          "chi2_stat": 160.01,
+          "p_value": 1.127975445308276e-36,
+          "p_display": "< 0.0001",
+          "significant_001": true
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 48.35,
+            "ci_low": 42.86,
+            "ci_high": 53.92
+          },
+          "f1": {
+            "mean": 65.14,
+            "ci_low": 60.0,
+            "ci_high": 70.06
+          },
+          "false_alarm": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 51.63,
+            "ci_low": 46.28,
+            "ci_high": 57.14
+          },
+          "delta_f1": {
+            "delta_mean": 34.85,
+            "ci_low": 30.11,
+            "ci_high": 40.0
+          },
+          "delta_fpr": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      "raw_hash_set": {
+        "mcnemar": {
+          "b_proposed_wins": 162,
+          "c_other_wins": 0,
+          "chi2_stat": 160.01,
+          "p_value": 1.127975445308276e-36,
+          "p_display": "< 0.0001",
+          "significant_001": true
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 48.35,
+            "ci_low": 42.86,
+            "ci_high": 53.92
+          },
+          "f1": {
+            "mean": 65.14,
+            "ci_low": 60.0,
+            "ci_high": 70.06
+          },
+          "false_alarm": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 51.63,
+            "ci_low": 46.28,
+            "ci_high": 57.14
+          },
+          "delta_f1": {
+            "delta_mean": 34.85,
+            "ci_low": 30.11,
+            "ci_high": 40.0
+          },
+          "delta_fpr": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      "nonce_only_set": {
+        "mcnemar": {
+          "b_proposed_wins": 198,
+          "c_other_wins": 0,
+          "chi2_stat": 196.01,
+          "p_value": 1.554756367923835e-44,
+          "p_display": "< 0.0001",
+          "significant_001": true
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "f1": {
+            "mean": 76.04,
+            "ci_low": 72.66,
+            "ci_high": 79.21
+          },
+          "false_alarm": {
+            "mean": 2.044,
+            "ci_low": 1.761,
+            "ci_high": 2.331
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "delta_f1": {
+            "delta_mean": 23.99,
+            "ci_low": 20.96,
+            "ci_high": 27.34
+          },
+          "delta_fpr": {
+            "delta_mean": -2.045,
+            "ci_low": -2.337,
+            "ci_high": -1.772
+          }
+        }
+      },
+      "sqlite_index": {
+        "mcnemar": {
+          "b_proposed_wins": 0,
+          "c_other_wins": 0,
+          "chi2_stat": 0.0,
+          "p_value": 1.0,
+          "p_display": "1.0000 (Tương đương về dự đoán)",
+          "significant_001": false
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "f1": {
+            "mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "false_alarm": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "delta_f1": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "delta_fpr": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      }
+    }
+  },
+  "wycheproof": {
+    "seed": 2024,
+    "n_bootstrap": 2000,
+    "proposed_ci": {
+      "recall": {
+        "mean": 100.0,
+        "ci_low": 100.0,
+        "ci_high": 100.0
+      },
+      "f1": {
+        "mean": 100.0,
+        "ci_low": 100.0,
+        "ci_high": 100.0
+      },
+      "false_alarm": {
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    },
+    "comparisons": {
+      "linear_raw": {
+        "mcnemar": {
+          "b_proposed_wins": 26,
+          "c_other_wins": 0,
+          "chi2_stat": 24.04,
+          "p_value": 9.443043861123425e-07,
+          "p_display": "< 0.0001",
+          "significant_001": true
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 45.83,
+            "ci_low": 32.0,
+            "ci_high": 60.0
+          },
+          "f1": {
+            "mean": 62.51,
+            "ci_low": 48.48,
+            "ci_high": 75.0
+          },
+          "false_alarm": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 54.32,
+            "ci_low": 40.35,
+            "ci_high": 68.0
+          },
+          "delta_f1": {
+            "delta_mean": 37.62,
+            "ci_low": 25.27,
+            "ci_high": 51.52
+          },
+          "delta_fpr": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      "raw_hash_set": {
+        "mcnemar": {
+          "b_proposed_wins": 26,
+          "c_other_wins": 0,
+          "chi2_stat": 24.04,
+          "p_value": 9.443043861123425e-07,
+          "p_display": "< 0.0001",
+          "significant_001": true
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 45.83,
+            "ci_low": 32.0,
+            "ci_high": 60.0
+          },
+          "f1": {
+            "mean": 62.51,
+            "ci_low": 48.48,
+            "ci_high": 75.0
+          },
+          "false_alarm": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 54.32,
+            "ci_low": 40.35,
+            "ci_high": 68.0
+          },
+          "delta_f1": {
+            "delta_mean": 37.62,
+            "ci_low": 25.27,
+            "ci_high": 51.52
+          },
+          "delta_fpr": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      "nonce_only_set": {
+        "mcnemar": {
+          "b_proposed_wins": 789,
+          "c_other_wins": 0,
+          "chi2_stat": 787.0,
+          "p_value": 3.616166394405045e-173,
+          "p_display": "< 0.0001",
+          "significant_001": true
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "f1": {
+            "mean": 10.89,
+            "ci_low": 8.05,
+            "ci_high": 13.76
+          },
+          "false_alarm": {
+            "mean": 7.93,
+            "ci_low": 7.387,
+            "ci_high": 8.443
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "delta_f1": {
+            "delta_mean": 89.21,
+            "ci_low": 86.27,
+            "ci_high": 91.76
+          },
+          "delta_fpr": {
+            "delta_mean": -7.938,
+            "ci_low": -8.486,
+            "ci_high": -7.389
+          }
+        }
+      },
+      "sqlite_index": {
+        "mcnemar": {
+          "b_proposed_wins": 0,
+          "c_other_wins": 0,
+          "chi2_stat": 0.0,
+          "p_value": 1.0,
+          "p_display": "1.0000 (Tương đương về dự đoán)",
+          "significant_001": false
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "f1": {
+            "mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "false_alarm": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "delta_f1": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "delta_fpr": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      }
+    }
+  },
+  "cavs_pyca": {
+    "seed": 2024,
+    "n_bootstrap": 2000,
+    "proposed_ci": {
+      "recall": {
+        "mean": 100.0,
+        "ci_low": 100.0,
+        "ci_high": 100.0
+      },
+      "f1": {
+        "mean": 100.0,
+        "ci_low": 100.0,
+        "ci_high": 100.0
+      },
+      "false_alarm": {
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    },
+    "comparisons": {
+      "linear_raw": {
+        "mcnemar": {
+          "b_proposed_wins": 284,
+          "c_other_wins": 0,
+          "chi2_stat": 282.0,
+          "p_value": 2.747891825736585e-63,
+          "p_display": "< 0.0001",
+          "significant_001": true
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 51.14,
+            "ci_low": 47.21,
+            "ci_high": 55.21
+          },
+          "f1": {
+            "mean": 67.65,
+            "ci_low": 64.14,
+            "ci_high": 71.15
+          },
+          "false_alarm": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 48.89,
+            "ci_low": 44.74,
+            "ci_high": 52.81
+          },
+          "delta_f1": {
+            "delta_mean": 32.38,
+            "ci_low": 28.81,
+            "ci_high": 35.88
+          },
+          "delta_fpr": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      "raw_hash_set": {
+        "mcnemar": {
+          "b_proposed_wins": 284,
+          "c_other_wins": 0,
+          "chi2_stat": 282.0,
+          "p_value": 2.747891825736585e-63,
+          "p_display": "< 0.0001",
+          "significant_001": true
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 51.14,
+            "ci_low": 47.21,
+            "ci_high": 55.21
+          },
+          "f1": {
+            "mean": 67.65,
+            "ci_low": 64.14,
+            "ci_high": 71.15
+          },
+          "false_alarm": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 48.89,
+            "ci_low": 44.74,
+            "ci_high": 52.81
+          },
+          "delta_f1": {
+            "delta_mean": 32.38,
+            "ci_low": 28.81,
+            "ci_high": 35.88
+          },
+          "delta_fpr": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      "nonce_only_set": {
+        "mcnemar": {
+          "b_proposed_wins": 9861,
+          "c_other_wins": 0,
+          "chi2_stat": 9859.0,
+          "p_value": 0.0,
+          "p_display": "< 0.0001",
+          "significant_001": true
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "f1": {
+            "mean": 10.54,
+            "ci_low": 9.7,
+            "ci_high": 11.34
+          },
+          "false_alarm": {
+            "mean": 33.521,
+            "ci_low": 32.998,
+            "ci_high": 34.068
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "delta_f1": {
+            "delta_mean": 89.46,
+            "ci_low": 88.68,
+            "ci_high": 90.24
+          },
+          "delta_fpr": {
+            "delta_mean": -33.528,
+            "ci_low": -34.067,
+            "ci_high": -32.989
+          }
+        }
+      },
+      "sqlite_index": {
+        "mcnemar": {
+          "b_proposed_wins": 0,
+          "c_other_wins": 0,
+          "chi2_stat": 0.0,
+          "p_value": 1.0,
+          "p_display": "1.0000 (Tương đương về dự đoán)",
+          "significant_001": false
+        },
+        "other_ci": {
+          "recall": {
+            "mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "f1": {
+            "mean": 100.0,
+            "ci_low": 100.0,
+            "ci_high": 100.0
+          },
+          "false_alarm": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "paired_bootstrap_ci": {
+          "delta_recall": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "delta_f1": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "delta_fpr": {
+            "delta_mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      }
+    }
+  }
+}

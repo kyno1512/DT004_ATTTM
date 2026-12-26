@@ -1,0 +1,64 @@
+# ==============================================================================
+# CẤU HÌNH THỰC NGHIỆM ĐỒ ÁN DT004 (CUỐI KỲ - 3 TẬP DỮ LIỆU × 3 SEED)
+# ==============================================================================
+project_name: "AES-GCM Nonce Reuse Detection via Log Analysis"
+
+# --- Đường dẫn mặc định (tương thích ngược với các script cũ) ---
+raw_data: "data/raw/internalProjection.json"
+data_source_url: "https://github.com/usnistgov/ACVP-Server/tree/master/gen-val/json-files/ACVP-AES-GCM-1.0"
+data_download_date: "2026-10-01"
+processed_dir: "data/processed"
+sqlite_db: "data/processed/logs.db"
+results_dir: "results"
+
+# --- 3 seed cố định (đảm bảo tái lập và đánh giá độ ổn định) ---
+test_seeds: [7, 123, 2024]
+
+# --- Tham số mặc định cho tập chuẩn chính (NIST ACVP) ---
+n_logs: 10000                 # Số lượng dòng log mỗi seed
+reuse_rate: 0.03              # Tỷ lệ vi phạm lặp nonce (3%)
+hard_negative_rate: 0.02      # Tỷ lệ cùng nonce nhưng KHÁC khóa (2% - an toàn)
+
+# --- 3 tập dữ liệu chuẩn công khai độc lập ---
+datasets:
+  nist_acvp:
+    display_name: "NIST ACVP-AES-GCM-1.0"
+    raw_file: "data/raw/internalProjection.json"
+    format: "acvp_json"
+    source_url: "https://github.com/usnistgov/ACVP-Server/tree/master/gen-val/json-files/ACVP-AES-GCM-1.0"
+    license: "Public Domain (NIST - US Government)"
+    download_date: "2026-10-01"
+    csv_prefix: "logs"
+    n_logs: 10000
+    reuse_rate: 0.03
+    hard_negative_rate: 0.02
+    multi_format: false
+    description: "Tập chuẩn chính (3% vi phạm, 2% hard negative) dùng đối sánh Baseline & Ablation"
+
+  wycheproof:
+    display_name: "Google Project Wycheproof (AES-GCM)"
+    raw_file: "data/raw/aes_gcm_test.json"
+    format: "wycheproof_json"
+    source_url: "https://github.com/C2SP/wycheproof/blob/main/testvectors_v1/aes_gcm_test.json"
+    license: "Apache License 2.0 (Google Security / C2SP)"
+    download_date: "2026-12-03"
+    csv_prefix: "wycheproof"
+    n_logs: 10000
+    reuse_rate: 0.005
+    hard_negative_rate: 0.05
+    multi_format: false
+    description: "Nguồn độc lập #2 (0.5% vi phạm siêu hiếm, 5% hard negative) kiểm chứng Nghịch lý Accuracy"
+
+  cavs_pyca:
+    display_name: "PyCA cryptography / NIST CAVS 14.0 (AES-256-GCM)"
+    raw_file: "data/raw/gcmEncryptExtIV256.rsp"
+    format: "cavs_rsp"
+    source_url: "https://github.com/pyca/cryptography/blob/main/vectors/cryptography_vectors/ciphers/AES/GCM/gcmEncryptExtIV256.rsp"
+    license: "Apache-2.0 / BSD-3-Clause (PyCA) & Public Domain (NIST CAVS)"
+    download_date: "2026-12-03"
+    csv_prefix: "cavs_pyca"
+    n_logs: 30000
+    reuse_rate: 0.02
+    hard_negative_rate: 0.03
+    multi_format: true
+    description: "Nguồn độc lập #3 (tải lớn 30.000 log, đa định dạng hex 0x / chữ HOA / : / - / khoảng trắng)"

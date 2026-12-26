@@ -1,0 +1,20 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="d1" name="19_RAM_vs_SQLite">
+    <mxGraphModel dx="1060" dy="440" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1060" pageHeight="440">
+      <root>
+      <mxCell id="0" />
+      <mxCell id="1" parent="0" />
+      <mxCell id="top" value="PHỐI HỢP HAI TẦNG: PROPOSED RAM O(1) VÀ SQLITE B-TREE O(log N)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="30" y="20" width="1000" height="48" as="geometry" /></mxCell>
+      <mxCell id="in" value="Luồng log đầu vào&lt;br&gt;(key_id, nonce, ts)&lt;br&gt;Chuẩn hóa hex" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="30" y="105" width="220" height="210" as="geometry" /></mxCell>
+      <mxCell id="t1" value="Tầng 1: ProposedDetector O(1) RAM&lt;br&gt;269k–373k log/s | Recall 100%, FPR 0% | 2,3–9,3 MB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="295" y="105" width="410" height="95" as="geometry" /></mxCell>
+      <mxCell id="t2" value="Tầng 2: SQLiteIndexDetector O(log N) Đĩa&lt;br&gt;102k–202k log/s | RAM ~101 KB | Lưu bền vững" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="295" y="220" width="410" height="95" as="geometry" /></mxCell>
+      <mxCell id="out" value="Đầu ra SOC &amp; Pháp y&lt;br&gt;• Tầng 1 → SIEM CRITICAL&lt;br&gt;• Tầng 2 → logs.db + CSV" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="750" y="105" width="280" height="210" as="geometry" /></mxCell>
+      <mxCell id="bot" value="Đánh đổi kỹ thuật: McNemar p = 1,0000 (dự đoán giống hệt 100%), bổ trợ nhau giữa tốc độ và lưu trữ bền vững" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;dashed=1;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="30" y="345" width="1000" height="65" as="geometry" /></mxCell>
+      <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;" edge="1" parent="1" source="in" target="t1"><mxGeometry relative="1" as="geometry" /></mxCell>
+      <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;" edge="1" parent="1" source="in" target="t2"><mxGeometry relative="1" as="geometry" /></mxCell>
+      <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;" edge="1" parent="1" source="t1" target="out"><mxGeometry relative="1" as="geometry" /></mxCell>
+      <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;" edge="1" parent="1" source="t2" target="out"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

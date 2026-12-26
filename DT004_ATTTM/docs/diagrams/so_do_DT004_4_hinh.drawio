@@ -1,0 +1,124 @@
+<mxfile host="app.diagrams.net" modified="2026-12-06T15:05:00.000Z" agent="Draw.io" version="24.7.17">
+  <diagram id="tab1-nonce" name="1. Nguyên lý trùng Nonce (Slide 3)">
+    <mxGraphModel dx="1140" dy="520" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1140" pageHeight="490" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;Giao dịch 1&lt;/b&gt;&lt;br&gt;Nonce N: 025187FC61CF0F6014EC97A4&lt;br&gt;P1: &quot;PAY 100K&quot; (8 byte)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=11.5;" vertex="1" parent="1">
+          <mxGeometry x="25" y="30" width="295" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b&gt;Mã hóa AES-256-GCM&lt;/b&gt;&lt;br&gt;(Khóa K, Nonce N)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f2f2f2;strokeColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="365" y="30" width="195" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;Ciphertext C1&lt;/b&gt;&lt;br&gt;4AE749CCB1382BAB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="605" y="30" width="215" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;Giao dịch 2 (Trùng Nonce)&lt;/b&gt;&lt;br&gt;CÙNG N: 025187FC61CF0F6014EC97A4&lt;br&gt;P2: &quot;OTP 8899&quot; (8 byte)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ededed;strokeColor=#000000;strokeWidth=2;fontSize=11.5;" vertex="1" parent="1">
+          <mxGeometry x="25" y="165" width="295" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;Mã hóa AES-256-GCM&lt;/b&gt;&lt;br&gt;(Cùng Khóa K, Nonce N)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f2f2f2;strokeColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="365" y="166" width="195" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b&gt;Ciphertext C2&lt;/b&gt;&lt;br&gt;55F240CCB83022D9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ededed;strokeColor=#000000;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="605" y="166" width="215" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;b&gt;XOR&lt;br&gt;(Nghe lén)&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="895" y="102" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;b&gt;HẬU QUẢ: C1 XOR C2 = 4AE749CCB1382BAB XOR 55F240CCB83022D9 = 1F15090009080972 (= P1 XOR P2)&lt;/b&gt;&lt;br&gt;• Lộ bản rõ: Nếu biết P1 = &quot;PAY 100K&quot; cùng C1, C2 → suy ra P2 = P1 XOR C1 XOR C2 = &quot;OTP 8899&quot;&lt;br&gt;• Tính toàn vẹn &amp; xác thực bị suy giảm nghiêm trọng: có thể bị khai thác để giả mạo Authentication Tag" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;fillColor=#f5f5f5;strokeColor=#000000;strokeWidth=2;fontSize=11.5;" vertex="1" parent="1">
+          <mxGeometry x="25" y="305" width="795" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="5" target="6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="6" target="7"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0.5;entryY=0;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="4" target="8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="7" target="8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=1;entryY=0.5;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="8" target="9"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="tab2-data" name="2. Quy trình xử lý dữ liệu (Slide 8)">
+    <mxGraphModel dx="1140" dy="300" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1140" pageHeight="260" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;1. Đọc 3 tệp gốc (data/raw/)&lt;/b&gt;&lt;br&gt;&lt;br&gt;NIST (60), Wycheproof (316),&lt;br&gt;CAVS (7.875)&lt;br&gt;Lưu SHA-256 vào manifest.json" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="25" y="55" width="235" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b&gt;2. Lọc dữ liệu lỗi&lt;/b&gt;&lt;br&gt;&lt;br&gt;Riêng Wycheproof:&lt;br&gt;bỏ 6 ca IV rỗng và 78 ca trùng&lt;br&gt;(còn 232 ca sạch)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="305" y="55" width="235" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;3. Băm khóa thành key_id&lt;/b&gt;&lt;br&gt;&lt;br&gt;Đổi khóa thành chuỗi 16 ký tự,&lt;br&gt;không lưu khóa bí mật vào log" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="585" y="55" width="235" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;4. Xuất log (data/processed/)&lt;/b&gt;&lt;br&gt;&lt;br&gt;9 file CSV (3 kịch bản × 3 seed:&lt;br&gt;7, 123, 2024)&lt;br&gt;Lưu bản NIST vào logs.db" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="865" y="55" width="245" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="4" target="5"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="tab3-arch" name="3. Kiến trúc hệ thống (Dọc)">
+    <mxGraphModel dx="820" dy="740" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="820" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;1. Nhật ký đầu vào&lt;/b&gt;&lt;br&gt;(key_id đã băm, nonce, timestamp, service)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="220" y="30" width="360" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b&gt;2. Chuẩn hóa chuỗi Hex&lt;/b&gt;&lt;br&gt;Chữ thường, bỏ '0x', ':', '-', khoảng trắng&lt;br&gt;(vd: '0xA1:B2' → 'a1b2')" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="220" y="145" width="360" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;3. Tra cứu Hash Table&lt;br&gt;(set O(1))&lt;br&gt;Đã có cặp (key_id, nonce)?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;fontSize=12.5;" vertex="1" parent="1">
+          <mxGeometry x="255" y="275" width="290" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;Giao dịch bình thường&lt;/b&gt;&lt;br&gt;Lưu cặp (key_id, nonce)&lt;br&gt;vào Hash Table &amp; SQLite" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12.5;" vertex="1" parent="1">
+          <mxGeometry x="70" y="485" width="265" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;PHÁT HIỆN VI PHẠM (CRITICAL)&lt;/b&gt;&lt;br&gt;Xuất cảnh báo SIEM (JSON)&lt;br&gt;&amp; truy vết dòng log gốc (SQLite)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f2f2f2;strokeColor=#000000;strokeWidth=2;fontSize=12.5;" vertex="1" parent="1">
+          <mxGeometry x="465" y="485" width="265" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Nguyên tắc bảo mật: Hệ thống chỉ đọc key_id đã băm SHA-256 và nonce — KHÔNG truy cập khóa bí mật K hay bản rõ." style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#444444;strokeWidth=1.2;fontSize=12;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="70" y="615" width="660" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" value="Chưa có" style="edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=0.5;entryY=0;strokeWidth=1.5;strokeColor=#000000;fontSize=12;fontStyle=1;" edge="1" parent="1" source="4" target="5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" value="Đã tồn tại" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0.5;entryY=0;strokeWidth=1.5;strokeColor=#000000;fontSize=12;fontStyle=1;" edge="1" parent="1" source="4" target="6"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="tab4-compare" name="4. So sánh 5 phương pháp (Slide 9)">
+    <mxGraphModel dx="1140" dy="400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1140" pageHeight="380" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g1" value="&lt;b&gt;Baseline gốc&lt;/b&gt;" style="text;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="30" y="15" width="190" height="25" as="geometry" /></mxCell>
+        <mxCell id="g2" value="&lt;b&gt;Thử nghiệm cắt bỏ (Ablation)&lt;/b&gt;" style="text;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="255" y="15" width="415" height="25" as="geometry" /></mxCell>
+        <mxCell id="g3" value="&lt;b&gt;Đối chứng CSDL&lt;/b&gt;" style="text;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="705" y="15" width="190" height="25" as="geometry" /></mxCell>
+        <mxCell id="g4" value="&lt;b&gt;Đề xuất&lt;/b&gt;" style="text;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="930" y="15" width="190" height="25" as="geometry" /></mxCell>
+
+        <mxCell id="h1" value="&lt;b&gt;1. Baseline&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1"><mxGeometry x="30" y="50" width="190" height="45" as="geometry" /></mxCell>
+        <mxCell id="b1" value="Lưu trữ: list O(N)&lt;br&gt;&lt;br&gt;Chuẩn hóa hex: Không&lt;br&gt;Ghép key_id: Có&lt;hr&gt;Bản giữa kỳ&lt;br&gt;(chậm, sót ~50%)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12.5;" vertex="1" parent="1"><mxGeometry x="30" y="102" width="190" height="225" as="geometry" /></mxCell>
+
+        <mxCell id="h2" value="&lt;b&gt;2. Raw Hash&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1"><mxGeometry x="255" y="50" width="190" height="45" as="geometry" /></mxCell>
+        <mxCell id="b2" value="Lưu trữ: set O(1)&lt;br&gt;&lt;br&gt;Chuẩn hóa hex: Không&lt;br&gt;Ghép key_id: Có&lt;hr&gt;Thử cắt bỏ&lt;br&gt;chuẩn hóa hex" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12.5;" vertex="1" parent="1"><mxGeometry x="255" y="102" width="190" height="225" as="geometry" /></mxCell>
+
+        <mxCell id="h3" value="&lt;b&gt;3. Nonce-Only&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1"><mxGeometry x="480" y="50" width="190" height="45" as="geometry" /></mxCell>
+        <mxCell id="b3" value="Lưu trữ: set O(1)&lt;br&gt;&lt;br&gt;Chuẩn hóa hex: Có&lt;br&gt;Ghép key_id: Không&lt;hr&gt;Thử cắt bỏ&lt;br&gt;ghép key_id" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12.5;" vertex="1" parent="1"><mxGeometry x="480" y="102" width="190" height="225" as="geometry" /></mxCell>
+
+        <mxCell id="h4" value="&lt;b&gt;4. SQLite Index&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#000000;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1"><mxGeometry x="705" y="50" width="190" height="45" as="geometry" /></mxCell>
+        <mxCell id="b4" value="Lưu trữ: CSDL đĩa&lt;br&gt;&lt;br&gt;Chuẩn hóa hex: Có&lt;br&gt;Ghép key_id: Có&lt;hr&gt;Đối chứng&lt;br&gt;lưu đĩa B-Tree" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#000000;strokeWidth=1.5;fontSize=12.5;" vertex="1" parent="1"><mxGeometry x="705" y="102" width="190" height="225" as="geometry" /></mxCell>
+
+        <mxCell id="h5" value="&lt;b&gt;5. Proposed&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;fontColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="1"><mxGeometry x="930" y="50" width="190" height="45" as="geometry" /></mxCell>
+        <mxCell id="b5" value="Lưu trữ: set O(1)&lt;br&gt;&lt;br&gt;Chuẩn hóa hex: Có&lt;br&gt;Ghép key_id: Có&lt;hr&gt;&lt;b&gt;Đề xuất chính&lt;br&gt;(nhanh &amp; đủ bước)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eaeaea;strokeColor=#000000;strokeWidth=2;fontSize=12.5;" vertex="1" parent="1"><mxGeometry x="930" y="102" width="190" height="225" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

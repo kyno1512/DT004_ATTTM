@@ -1,0 +1,832 @@
+{
+  "so_seed": 3,
+  "danh_sach_seed": [
+    7,
+    123,
+    2024
+  ],
+  "baseline": {
+    "accuracy": {
+      "mean": 98.49,
+      "std": 0.1,
+      "display": "98.5%"
+    },
+    "precision": {
+      "mean": 100.0,
+      "std": 0.0,
+      "display": "100.0%"
+    },
+    "recall": {
+      "mean": 50.88,
+      "std": 2.59,
+      "display": "50.9%"
+    },
+    "f1": {
+      "mean": 67.42,
+      "std": 2.27,
+      "display": "67.4%"
+    },
+    "false_alarm": {
+      "mean": 0.0,
+      "std": 0.0,
+      "display": "0.000%"
+    },
+    "processing_rate": {
+      "mean": 8148.83,
+      "std": 315.74,
+      "display": "8,148.8"
+    },
+    "ram_peak_kb": {
+      "mean": 695.23,
+      "std": 66.66,
+      "display": "695.2 KB"
+    }
+  },
+  "proposed": {
+    "accuracy": {
+      "mean": 100.0,
+      "std": 0.0,
+      "display": "100.0%"
+    },
+    "precision": {
+      "mean": 100.0,
+      "std": 0.0,
+      "display": "100.0%"
+    },
+    "recall": {
+      "mean": 100.0,
+      "std": 0.0,
+      "display": "100.0%"
+    },
+    "f1": {
+      "mean": 100.0,
+      "std": 0.0,
+      "display": "100.0%"
+    },
+    "false_alarm": {
+      "mean": 0.0,
+      "std": 0.0,
+      "display": "0.000%"
+    },
+    "processing_rate": {
+      "mean": 638249.47,
+      "std": 97018.07,
+      "display": "638,249.5"
+    },
+    "ram_peak_kb": {
+      "mean": 2383.73,
+      "std": 0.67,
+      "display": "2383.7 KB"
+    }
+  },
+  "all_detectors_nist": {
+    "linear_raw": {
+      "accuracy": {
+        "mean": 98.49,
+        "std": 0.1,
+        "display": "98.5%"
+      },
+      "precision": {
+        "mean": 100.0,
+        "std": 0.0,
+        "display": "100.0%"
+      },
+      "recall": {
+        "mean": 50.88,
+        "std": 2.59,
+        "display": "50.9%"
+      },
+      "f1": {
+        "mean": 67.42,
+        "std": 2.27,
+        "display": "67.4%"
+      },
+      "false_alarm": {
+        "mean": 0.0,
+        "std": 0.0,
+        "display": "0.000%"
+      },
+      "processing_rate": {
+        "mean": 8148.83,
+        "std": 315.74,
+        "display": "8,148.8"
+      },
+      "ram_peak_kb": {
+        "mean": 695.23,
+        "std": 66.66,
+        "display": "695.2 KB"
+      }
+    },
+    "raw_hash_set": {
+      "accuracy": {
+        "mean": 98.49,
+        "std": 0.1,
+        "display": "98.5%"
+      },
+      "precision": {
+        "mean": 100.0,
+        "std": 0.0,
+        "display": "100.0%"
+      },
+      "recall": {
+        "mean": 50.88,
+        "std": 2.59,
+        "display": "50.9%"
+      },
+      "f1": {
+        "mean": 67.42,
+        "std": 2.27,
+        "display": "67.4%"
+      },
+      "false_alarm": {
+        "mean": 0.0,
+        "std": 0.0,
+        "display": "0.000%"
+      },
+      "processing_rate": {
+        "mean": 1368682.13,
+        "std": 949169.38,
+        "display": "1,368,682.1"
+      },
+      "ram_peak_kb": {
+        "mean": 1210.13,
+        "std": 0.46,
+        "display": "1210.1 KB"
+      }
+    },
+    "nonce_only_set": {
+      "accuracy": {
+        "mean": 98.03,
+        "std": 0.07,
+        "display": "98.0%"
+      },
+      "precision": {
+        "mean": 60.95,
+        "std": 1.13,
+        "display": "61.0%"
+      },
+      "recall": {
+        "mean": 100.0,
+        "std": 0.0,
+        "display": "100.0%"
+      },
+      "f1": {
+        "mean": 75.74,
+        "std": 0.88,
+        "display": "75.7%"
+      },
+      "false_alarm": {
+        "mean": 2.036,
+        "std": 0.072,
+        "display": "2.036%"
+      },
+      "processing_rate": {
+        "mean": 1396092.8,
+        "std": 113110.48,
+        "display": "1,396,092.8"
+      },
+      "ram_peak_kb": {
+        "mean": 1225.6,
+        "std": 0.56,
+        "display": "1225.6 KB"
+      }
+    },
+    "sqlite_index": {
+      "accuracy": {
+        "mean": 100.0,
+        "std": 0.0,
+        "display": "100.0%"
+      },
+      "precision": {
+        "mean": 100.0,
+        "std": 0.0,
+        "display": "100.0%"
+      },
+      "recall": {
+        "mean": 100.0,
+        "std": 0.0,
+        "display": "100.0%"
+      },
+      "f1": {
+        "mean": 100.0,
+        "std": 0.0,
+        "display": "100.0%"
+      },
+      "false_alarm": {
+        "mean": 0.0,
+        "std": 0.0,
+        "display": "0.000%"
+      },
+      "processing_rate": {
+        "mean": 284402.77,
+        "std": 2222.16,
+        "display": "284,402.8"
+      },
+      "ram_peak_kb": {
+        "mean": 101.1,
+        "std": 0.0,
+        "display": "101.1 KB"
+      }
+    },
+    "proposed": {
+      "accuracy": {
+        "mean": 100.0,
+        "std": 0.0,
+        "display": "100.0%"
+      },
+      "precision": {
+        "mean": 100.0,
+        "std": 0.0,
+        "display": "100.0%"
+      },
+      "recall": {
+        "mean": 100.0,
+        "std": 0.0,
+        "display": "100.0%"
+      },
+      "f1": {
+        "mean": 100.0,
+        "std": 0.0,
+        "display": "100.0%"
+      },
+      "false_alarm": {
+        "mean": 0.0,
+        "std": 0.0,
+        "display": "0.000%"
+      },
+      "processing_rate": {
+        "mean": 638249.47,
+        "std": 97018.07,
+        "display": "638,249.5"
+      },
+      "ram_peak_kb": {
+        "mean": 2383.73,
+        "std": 0.67,
+        "display": "2383.7 KB"
+      }
+    }
+  },
+  "cross_dataset": {
+    "nist_acvp": {
+      "linear_raw": {
+        "accuracy": {
+          "mean": 98.49,
+          "std": 0.1,
+          "display": "98.5%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 50.88,
+          "std": 2.59,
+          "display": "50.9%"
+        },
+        "f1": {
+          "mean": 67.42,
+          "std": 2.27,
+          "display": "67.4%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 8148.83,
+          "std": 315.74,
+          "display": "8,148.8"
+        },
+        "ram_peak_kb": {
+          "mean": 695.23,
+          "std": 66.66,
+          "display": "695.2 KB"
+        }
+      },
+      "raw_hash_set": {
+        "accuracy": {
+          "mean": 98.49,
+          "std": 0.1,
+          "display": "98.5%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 50.88,
+          "std": 2.59,
+          "display": "50.9%"
+        },
+        "f1": {
+          "mean": 67.42,
+          "std": 2.27,
+          "display": "67.4%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 1368682.13,
+          "std": 949169.38,
+          "display": "1,368,682.1"
+        },
+        "ram_peak_kb": {
+          "mean": 1210.13,
+          "std": 0.46,
+          "display": "1210.1 KB"
+        }
+      },
+      "nonce_only_set": {
+        "accuracy": {
+          "mean": 98.03,
+          "std": 0.07,
+          "display": "98.0%"
+        },
+        "precision": {
+          "mean": 60.95,
+          "std": 1.13,
+          "display": "61.0%"
+        },
+        "recall": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "f1": {
+          "mean": 75.74,
+          "std": 0.88,
+          "display": "75.7%"
+        },
+        "false_alarm": {
+          "mean": 2.036,
+          "std": 0.072,
+          "display": "2.036%"
+        },
+        "processing_rate": {
+          "mean": 1396092.8,
+          "std": 113110.48,
+          "display": "1,396,092.8"
+        },
+        "ram_peak_kb": {
+          "mean": 1225.6,
+          "std": 0.56,
+          "display": "1225.6 KB"
+        }
+      },
+      "sqlite_index": {
+        "accuracy": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "f1": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 284402.77,
+          "std": 2222.16,
+          "display": "284,402.8"
+        },
+        "ram_peak_kb": {
+          "mean": 101.1,
+          "std": 0.0,
+          "display": "101.1 KB"
+        }
+      },
+      "proposed": {
+        "accuracy": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "f1": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 638249.47,
+          "std": 97018.07,
+          "display": "638,249.5"
+        },
+        "ram_peak_kb": {
+          "mean": 2383.73,
+          "std": 0.67,
+          "display": "2383.7 KB"
+        }
+      }
+    },
+    "wycheproof": {
+      "linear_raw": {
+        "accuracy": {
+          "mean": 99.76,
+          "std": 0.03,
+          "display": "99.8%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 50.5,
+          "std": 10.47,
+          "display": "50.5%"
+        },
+        "f1": {
+          "mean": 66.7,
+          "std": 8.94,
+          "display": "66.7%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 7823.6,
+          "std": 44.79,
+          "display": "7,823.6"
+        },
+        "ram_peak_kb": {
+          "mean": 664.7,
+          "std": 0.53,
+          "display": "664.7 KB"
+        }
+      },
+      "raw_hash_set": {
+        "accuracy": {
+          "mean": 99.76,
+          "std": 0.03,
+          "display": "99.8%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 50.5,
+          "std": 10.47,
+          "display": "50.5%"
+        },
+        "f1": {
+          "mean": 66.7,
+          "std": 8.94,
+          "display": "66.7%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 1841098.87,
+          "std": 200346.0,
+          "display": "1,841,098.9"
+        },
+        "ram_peak_kb": {
+          "mean": 1218.4,
+          "std": 0.53,
+          "display": "1218.4 KB"
+        }
+      },
+      "nonce_only_set": {
+        "accuracy": {
+          "mean": 92.45,
+          "std": 0.41,
+          "display": "92.4%"
+        },
+        "precision": {
+          "mean": 6.16,
+          "std": 1.01,
+          "display": "6.2%"
+        },
+        "recall": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "f1": {
+          "mean": 11.59,
+          "std": 1.79,
+          "display": "11.6%"
+        },
+        "false_alarm": {
+          "mean": 7.591,
+          "std": 0.406,
+          "display": "7.591%"
+        },
+        "processing_rate": {
+          "mean": 1463294.6,
+          "std": 19408.91,
+          "display": "1,463,294.6"
+        },
+        "ram_peak_kb": {
+          "mean": 1286.0,
+          "std": 2.19,
+          "display": "1286.0 KB"
+        }
+      },
+      "sqlite_index": {
+        "accuracy": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "f1": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 278331.5,
+          "std": 5169.99,
+          "display": "278,331.5"
+        },
+        "ram_peak_kb": {
+          "mean": 101.13,
+          "std": 0.06,
+          "display": "101.1 KB"
+        }
+      },
+      "proposed": {
+        "accuracy": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "f1": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 649597.07,
+          "std": 48648.82,
+          "display": "649,597.1"
+        },
+        "ram_peak_kb": {
+          "mean": 2512.5,
+          "std": 4.9,
+          "display": "2512.5 KB"
+        }
+      }
+    },
+    "cavs_pyca": {
+      "linear_raw": {
+        "accuracy": {
+          "mean": 99.06,
+          "std": 0.02,
+          "display": "99.1%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 50.54,
+          "std": 1.42,
+          "display": "50.5%"
+        },
+        "f1": {
+          "mean": 67.14,
+          "std": 1.26,
+          "display": "67.1%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 2189.13,
+          "std": 261.28,
+          "display": "2,189.1"
+        },
+        "ram_peak_kb": {
+          "mean": 2213.33,
+          "std": 0.76,
+          "display": "2213.3 KB"
+        }
+      },
+      "raw_hash_set": {
+        "accuracy": {
+          "mean": 99.06,
+          "std": 0.02,
+          "display": "99.1%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 50.54,
+          "std": 1.42,
+          "display": "50.5%"
+        },
+        "f1": {
+          "mean": 67.14,
+          "std": 1.26,
+          "display": "67.1%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 1635611.53,
+          "std": 168368.0,
+          "display": "1,635,611.5"
+        },
+        "ram_peak_kb": {
+          "mean": 4145.5,
+          "std": 0.79,
+          "display": "4145.5 KB"
+        }
+      },
+      "nonce_only_set": {
+        "accuracy": {
+          "mean": 67.29,
+          "std": 0.21,
+          "display": "67.3%"
+        },
+        "precision": {
+          "mean": 5.48,
+          "std": 0.07,
+          "display": "5.5%"
+        },
+        "recall": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "f1": {
+          "mean": 10.39,
+          "std": 0.13,
+          "display": "10.4%"
+        },
+        "false_alarm": {
+          "mean": 33.337,
+          "std": 0.227,
+          "display": "33.337%"
+        },
+        "processing_rate": {
+          "mean": 999341.47,
+          "std": 127810.38,
+          "display": "999,341.5"
+        },
+        "ram_peak_kb": {
+          "mean": 4745.2,
+          "std": 1176.0,
+          "display": "4745.2 KB"
+        }
+      },
+      "sqlite_index": {
+        "accuracy": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "f1": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 178177.93,
+          "std": 17126.5,
+          "display": "178,177.9"
+        },
+        "ram_peak_kb": {
+          "mean": 258.9,
+          "std": 0.0,
+          "display": "258.9 KB"
+        }
+      },
+      "proposed": {
+        "accuracy": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "precision": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "recall": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "f1": {
+          "mean": 100.0,
+          "std": 0.0,
+          "display": "100.0%"
+        },
+        "false_alarm": {
+          "mean": 0.0,
+          "std": 0.0,
+          "display": "0.000%"
+        },
+        "processing_rate": {
+          "mean": 381832.67,
+          "std": 97072.05,
+          "display": "381,832.7"
+        },
+        "ram_peak_kb": {
+          "mean": 9524.73,
+          "std": 7.92,
+          "display": "9524.7 KB"
+        }
+      }
+    }
+  }
+}

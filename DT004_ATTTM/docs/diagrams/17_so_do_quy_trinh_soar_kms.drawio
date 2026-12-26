@@ -1,0 +1,22 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="d1" name="17_Quy_Trinh_SOAR_KMS">
+    <mxGraphModel dx="1060" dy="440" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1060" pageHeight="440">
+      <root>
+      <mxCell id="0" />
+      <mxCell id="1" parent="0" />
+      <mxCell id="top" value="QUY TRÌNH ỨNG PHÓ SỰ CỐ TỰ ĐỘNG (SOC / SOAR PLAYBOOK)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="30" y="20" width="1000" height="50" as="geometry" /></mxCell>
+      <mxCell id="s1" value="Bước 1: Phát hiện (DT004)&lt;br&gt;Chuẩn hóa hex + O(1)&lt;br&gt;Phát cảnh báo CRITICAL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="30" y="105" width="225" height="195" as="geometry" /></mxCell>
+      <mxCell id="s2" value="Bước 2: Tiếp nhận (SIEM)&lt;br&gt;Nhận JSON không lộ khóa&lt;br&gt;Đối chiếu log_id &amp; orig_log_id" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="288" y="105" width="225" height="195" as="geometry" /></mxCell>
+      <mxCell id="s3" value="Bước 3: Phản ứng (SOAR)&lt;br&gt;Gọi API KMS thu hồi khóa&lt;br&gt;Xoay vòng khóa tức thì" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="546" y="105" width="225" height="195" as="geometry" /></mxCell>
+      <mxCell id="s4" value="Bước 4: Hậu kiểm&lt;br&gt;Lưu kho pháp y SQLite&lt;br&gt;Truy vết VM rollback / IV" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="805" y="105" width="225" height="195" as="geometry" /></mxCell>
+      <mxCell id="b1" value="MTTR: Phát hiện &lt; 1 ms | Xoay vòng khóa KMS &lt; 5 giây" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;dashed=1;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="30" y="335" width="483" height="75" as="geometry" /></mxCell>
+      <mxCell id="b2" value="Data Minimization: Chỉ truyền key_id = SHA-256(K)[:16]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;dashed=1;fontSize=11;fontFamily=Times New Roman;" vertex="1" parent="1"><mxGeometry x="546" y="335" width="484" height="75" as="geometry" /></mxCell>
+      <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;" edge="1" parent="1" source="s1" target="s2"><mxGeometry relative="1" as="geometry" /></mxCell>
+      <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;" edge="1" parent="1" source="s2" target="s3"><mxGeometry relative="1" as="geometry" /></mxCell>
+      <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;" edge="1" parent="1" source="s3" target="s4"><mxGeometry relative="1" as="geometry" /></mxCell>
+      <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;" edge="1" parent="1" source="s1" target="b1"><mxGeometry relative="1" as="geometry" /></mxCell>
+      <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;" edge="1" parent="1" source="s3" target="b2"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

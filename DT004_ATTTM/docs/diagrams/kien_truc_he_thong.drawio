@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" agent="Draw.io">
+  <diagram id="dt004-arch" name="Kien truc he thong DT004">
+    <mxGraphModel dx="2870" dy="1881" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="620" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1f4e79;fontSize=13;fontStyle=1;" value="1. Nhật ký đầu vào&#xa;(key_id đã băm, nonce,&#xa;timestamp, service)" vertex="1">
+          <mxGeometry height="90" width="200" x="290" y="-170" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1f4e79;fontSize=13;fontStyle=1;" value="2. Chuẩn hóa Hex&#xa;Bỏ 0x, chữ thường,&#xa;bỏ &#39;:&#39;, &#39;-&#39;, khoảng trắng&#xa;(vd: 0xA1:B2 -&gt; a1b2)" vertex="1">
+          <mxGeometry height="90" width="220" x="300" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;fontStyle=1;" value="3. Tra cứu Bảng băm&#xa;(Hash Table - set O(1))&#xa;Kiểm tra cặp (key_id, nonce)" vertex="1">
+          <mxGeometry height="140" width="210" x="330" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#375623;fontSize=13;fontStyle=1;" value="Lưu cặp (key_id, nonce)&#xa;vào Hash Table &amp; SQLite&#xa;(Bình thường)" vertex="1">
+          <mxGeometry height="80" width="220" x="70" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#c00000;fontSize=13;fontStyle=1;" value="PHÁT HIỆN VI PHẠM!&#xa;Xuất cảnh báo SIEM (JSON)&#xa;&amp; truy vết log gốc (SQLite)" vertex="1">
+          <mxGeometry height="85" width="220" x="600" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="8" edge="1" parent="1" source="2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#1f4e79;" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#1f4e79;" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#375623;fontSize=12;" target="5" value="Chưa gặp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#c00000;fontSize=12;" target="6" value="Đã tồn tại">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

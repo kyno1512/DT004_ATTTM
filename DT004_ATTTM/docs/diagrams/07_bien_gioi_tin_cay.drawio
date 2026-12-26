@@ -1,0 +1,13 @@
+<mxfile host="app.diagrams.net" agent="Draw.io">
+  <diagram id="trust-bw" name="Sơ đồ Biên giới tin cậy (Đen trắng)">
+    <mxGraphModel dx="1100" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1040" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" /><mxCell id="1" parent="0" />
+        <mxCell id="z1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;strokeWidth=1.5;dashed=1;fontSize=12;" value="&lt;b&gt;VÙNG 1: MẠNG KHÔNG TIN CẬY (Untrusted Network)&lt;/b&gt;&lt;br&gt;Kẻ nghe lén thụ động và MitM chủ động: thu thập (IV, C1, C2, Tag) để tính C1 ⊕ C2 = P1 ⊕ P2 và khôi phục khóa GHASH H." vertex="1"><mxGeometry height="90" width="900" x="70" y="20" as="geometry" /></mxCell>
+        <mxCell id="z2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;fontSize=12;" value="&lt;b&gt;VÙNG 2: VÙNG BẢO VỆ MẬT MÃ CAO (Crypto Boundary)&lt;/b&gt;&lt;br&gt;HSM / KMS / OpenSSL Engine: Lưu giữ khóa bí mật K, sinh Nonce và thực thi AES-GCM." vertex="1"><mxGeometry height="95" width="900" x="70" y="160" as="geometry" /></mxCell>
+        <mxCell id="z3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;strokeWidth=1.6;fontSize=12;" value="&lt;b&gt;VÙNG 3: VÙNG GIÁM SÁT AN NINH (Hệ thống DT004)&lt;/b&gt;&lt;br&gt;Log Collector → chuan_hoa_hex() → ProposedDetector O(1) → SQLite logs.db (idx_key_nonce)." vertex="1"><mxGeometry height="95" width="900" x="70" y="310" as="geometry" /></mxCell>
+        <mxCell id="z4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e9e9e9;strokeColor=#000000;strokeWidth=1.6;fontSize=12;" value="&lt;b&gt;VÙNG 4: TRUNG TÂM ĐIỀU HÀNH AN NINH (SOC / SIEM)&lt;/b&gt;&lt;br&gt;Tiếp nhận cảnh báo JSON mức CRITICAL (siem_alerts.json), truy vết orig_log_id và thu hồi khóa." vertex="1"><mxGeometry height="90" width="900" x="70" y="460" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

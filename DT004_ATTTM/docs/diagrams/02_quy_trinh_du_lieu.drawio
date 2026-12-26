@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net" agent="Draw.io">
+  <diagram id="d2" name="2. Quy trình xử lý dữ liệu (Slide 8)">
+    <mxGraphModel dx="1127" dy="495" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1140" pageHeight="260" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12;" value="&lt;b&gt;1. Đọc 3 tệp gốc (data/raw/)&lt;/b&gt;&lt;br&gt;&lt;br&gt;NIST (60), Wycheproof (316),&lt;br&gt;CAVS (7.875)&lt;br&gt;Lưu SHA-256 vào manifest.json" vertex="1">
+          <mxGeometry height="130" width="235" x="25" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12;" value="&lt;b&gt;2. Lọc dữ liệu lỗi&lt;/b&gt;&lt;br&gt;&lt;br&gt;Riêng Wycheproof:&lt;br&gt;bỏ 6 ca IV rỗng và 78 ca trùng&lt;br&gt;(còn 232 ca sạch)" vertex="1">
+          <mxGeometry height="130" width="235" x="305" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12;" value="&lt;b&gt;3. Băm khóa thành key_id&lt;/b&gt;&lt;br&gt;&lt;br&gt;Đổi khóa thành chuỗi 16 ký tự,&lt;br&gt;không lưu khóa bí mật vào log" vertex="1">
+          <mxGeometry height="130" width="235" x="585" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontSize=12;" value="&lt;b&gt;4. Xuất log (data/processed/)&lt;/b&gt;&lt;br&gt;&lt;br&gt;9 file CSV (3 kịch bản × 3 seed:(7, 123, 2024)&lt;br&gt;Lưu bản NIST vào logs.db" vertex="1">
+          <mxGeometry height="130" width="245" x="865" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="2" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;strokeWidth=1.5;strokeColor=#000000;" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
