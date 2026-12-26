@@ -1,9 +1,0 @@
-<mxfile host="app.diagrams.net" agent="Draw.io">
-  <diagram id="proj-struct" name="Kiến trúc phân tầng thư mục & mô-đun DT004">
-    <mxGraphModel dx="1120" dy="540" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="460" math="0" shadow="0">
-      <root><mxCell id="0" /><mxCell id="1" parent="0" />
-        <mxCell id="r" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eaeaea;strokeColor=#000000;strokeWidth=1.6;" value="&lt;b&gt;Kho dự án DT004_ATTTM (GitHub Public)&lt;/b&gt;" vertex="1"><mxGeometry height="50" width="520" x="300" y="20" as="geometry" /></mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-</mxfile>
